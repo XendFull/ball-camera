@@ -1,0 +1,4 @@
+numpy
+opencv-python>=4.8
+torch>=2.6
+pyserial>=3.5

@@ -1,0 +1,5 @@
+ball_camera_wifi.h
+mount_alignment.json
+__pycache__/
+*.py[cod]
+.venv/
